@@ -1,0 +1,12 @@
+# Ignorar carpetas de dependencias (¡Súper importante!)
+backend/backend/node_modules/
+React/React/node_modules/
+
+# Ignorar archivos de entorno con contraseñas/llaves
+backend/backend/.env
+
+# Ignorar coberturas de pruebas (si aplica)
+backend/backend/coverage/
+
+# Opcional: Si no quieres subir los documentos de Word al repositorio de código
+*.docx
